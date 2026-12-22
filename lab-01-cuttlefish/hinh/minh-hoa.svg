@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="612" viewBox="0 0 1040 612" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">LAB 01 · Android chạy ở đâu trong Cuttlefish?</title>
+<desc id="desc">Host Linux. Chạy trình khởi tạo, công cụ ADB và các backend phần cứng ảo. Guest AAOS. Chạy kernel và Android từ image của guest. Lệnh adb shell chạy bên trong guest. VMM và KVM. VMM dùng KVM để thực thi guest trên phần cứng host.</desc>
+<rect x="0" y="0" width="1040" height="612" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">LAB 01</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#195bb0">HÌNH MINH HỌA</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     1 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Android chạy ở đâu trong Cuttlefish?</text>
+<rect x="30" y="120" width="488" height="392" rx="18" fill="#edf3f8" stroke="none" stroke-width="2"/>
+<g transform="translate(34 126) scale(1)">
+<rect x="18" y="15" width="444" height="350" rx="16" fill="#ffffff" stroke="#195bb0" stroke-width="3"/>
+<text x="43" y="55" text-anchor="start" font-size="24" font-weight="700" fill="#195bb0">Host Linux</text>
+<rect x="43" y="75" width="394" height="130" rx="13" fill="#d9f5ee" stroke="none" stroke-width="2"/>
+<text x="240" y="114" text-anchor="middle" font-size="23" font-weight="700" fill="#006f68">Guest AAOS</text>
+<rect x="56" y="131" width="171" height="53" rx="10" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="141.5" y="163.96" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Framework</text>
+<rect x="248" y="131" width="176" height="53" rx="10" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="336.0" y="163.96" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Kernel guest</text>
+<rect x="43" y="221" width="394" height="50" rx="10" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="240.0" y="253.14" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">VMM  +  KVM</text>
+<text x="240" y="320" text-anchor="middle" font-size="22" font-weight="700" fill="#102b46">CPU  ·  RAM  ·  lưu trữ</text>
+</g>
+<circle cx="558" cy="146" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="558" y="152" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="587" y="153" text-anchor="start" font-size="24" font-weight="700" fill="#195bb0">Host Linux</text>
+<text x="587" y="185" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Chạy trình khởi tạo, công cụ ADB và các</text>
+<text x="587" y="211" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">backend phần cứng ảo.</text>
+<path d="M544 249 L1008 249" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="276" r="16" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="558" y="282" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="587" y="283" text-anchor="start" font-size="24" font-weight="700" fill="#006f68">Guest AAOS</text>
+<text x="587" y="315" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Chạy kernel và Android từ image của guest.</text>
+<text x="587" y="341" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Lệnh adb shell chạy bên trong guest.</text>
+<path d="M544 379 L1008 379" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="406" r="16" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="558" y="412" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="587" y="413" text-anchor="start" font-size="24" font-weight="700" fill="#6947ad">VMM và KVM</text>
+<text x="587" y="445" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">VMM dùng KVM để thực</text>
+<text x="587" y="471" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">thi guest trên phần cứng host.</text>
+<rect x="0" y="536" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="574" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="581" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="567.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Host và guest có thể cùng là x86_64 nhưng có kernel và filesystem riêng. So sánh uname -r ở</text>
+<text x="81" y="595.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">hai phía.</text>
+</svg>

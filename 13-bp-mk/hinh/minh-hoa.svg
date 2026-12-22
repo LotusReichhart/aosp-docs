@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="612" viewBox="0 0 1040 612" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 13 · Đặt khai báo ở tệp nào?</title>
+<desc id="desc">Android.bp. Mô tả cách biên dịch app, binary và thư viện cùng các phụ thuộc. Product .mk. Chọn module cần cài, đặt thông tin sản phẩm và kế thừa cấu hình. BoardConfig.mk. Chọn kiến trúc và các thiết lập kernel, partition, xác minh image.</desc>
+<rect x="0" y="0" width="1040" height="612" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 13</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#195bb0">HÌNH MINH HỌA</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     1 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Đặt khai báo ở tệp nào?</text>
+<rect x="30" y="120" width="488" height="392" rx="18" fill="#edf3f8" stroke="none" stroke-width="2"/>
+<g transform="translate(34 126) scale(1)">
+<rect x="20" y="18" width="440" height="103" rx="12" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="54" cy="52" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="54" y="58" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="85" y="59" text-anchor="start" font-size="24" font-weight="700" fill="#195bb0">Android.bp</text>
+<text x="85" y="94" text-anchor="start" font-size="21" font-weight="400" fill="#334d66">android_app  ·  cc_binary</text>
+<rect x="20" y="136" width="440" height="103" rx="12" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="54" cy="170" r="16" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="54" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="85" y="177" text-anchor="start" font-size="24" font-weight="700" fill="#006f68">Product .mk</text>
+<text x="85" y="212" text-anchor="start" font-size="21" font-weight="400" fill="#334d66">PRODUCT_PACKAGES</text>
+<rect x="20" y="254" width="440" height="103" rx="12" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="54" cy="288" r="16" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="54" y="294" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="85" y="295" text-anchor="start" font-size="24" font-weight="700" fill="#6947ad">BoardConfig.mk</text>
+<text x="85" y="330" text-anchor="start" font-size="18" font-weight="400" fill="#334d66">TARGET_ARCH  ·  BOARD_AVB_ENABLE</text>
+</g>
+<circle cx="558" cy="146" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="558" y="152" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="587" y="153" text-anchor="start" font-size="24" font-weight="700" fill="#195bb0">Android.bp</text>
+<text x="587" y="185" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Mô tả cách biên dịch app, binary và thư</text>
+<text x="587" y="211" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">viện cùng các phụ thuộc.</text>
+<path d="M544 249 L1008 249" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="276" r="16" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="558" y="282" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="587" y="283" text-anchor="start" font-size="24" font-weight="700" fill="#006f68">Product .mk</text>
+<text x="587" y="315" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Chọn module cần cài, đặt thông tin sản</text>
+<text x="587" y="341" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">phẩm và kế thừa cấu hình.</text>
+<path d="M544 379 L1008 379" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="406" r="16" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="558" y="412" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="587" y="413" text-anchor="start" font-size="24" font-weight="700" fill="#6947ad">BoardConfig.mk</text>
+<text x="587" y="445" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Chọn kiến trúc và các thiết lập kernel,</text>
+<text x="587" y="471" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">partition, xác minh image.</text>
+<rect x="0" y="536" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="574" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="581" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="567.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Android.mk vẫn xuất hiện ở module cũ. Product .mk và BoardConfig.mk đảm nhiệm những</text>
+<text x="81" y="595.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">công việc khác.</text>
+</svg>

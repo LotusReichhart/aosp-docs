@@ -1,0 +1,2 @@
+PRODUCT_MAKEFILES := $(LOCAL_DIR)/mybrand_auto.mk
+COMMON_LUNCH_CHOICES := mybrand_auto-bp2a-eng

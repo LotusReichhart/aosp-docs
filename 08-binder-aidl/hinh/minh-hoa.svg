@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="612" viewBox="0 0 1040 612" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 08 · Hai process trong cùng một ứng dụng</title>
+<desc id="desc">Client. MainActivity nhận IBinder khi bindService kết nối thành công. Server. ProbeService chạy ở process :probe và triển khai IProbe.Stub. Kênh truyền. Binder chuyển dữ liệu giữa hai không gian địa chỉ tách biệt.</desc>
+<rect x="0" y="0" width="1040" height="612" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 08</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#195bb0">HÌNH MINH HỌA</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     1 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Hai process trong cùng một ứng dụng</text>
+<rect x="30" y="120" width="488" height="392" rx="18" fill="#edf3f8" stroke="none" stroke-width="2"/>
+<g transform="translate(34 126) scale(1)">
+<rect x="14" y="24" width="216" height="188" rx="13" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="122" y="61" text-anchor="middle" font-size="22" font-weight="700" fill="#195bb0">App</text>
+<text x="122" y="107" text-anchor="middle" font-size="20" font-weight="700" fill="#334d66">MainActivity</text>
+<rect x="28" y="139" width="188" height="55" rx="10" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="122.0" y="173.98" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Proxy</text>
+<rect x="250" y="24" width="216" height="188" rx="13" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="358" y="61" text-anchor="middle" font-size="22" font-weight="700" fill="#006f68">App :probe</text>
+<text x="358" y="107" text-anchor="middle" font-size="20" font-weight="700" fill="#334d66">ProbeService</text>
+<rect x="264" y="139" width="188" height="55" rx="10" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="358.0" y="173.98" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Stub</text>
+<rect x="15" y="287" width="450" height="68" rx="10" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="240.0" y="328.48" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Binder driver  ·  kernel</text>
+<path d="M122 205 L122.0 276.0" fill="none" stroke="#195bb0" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(122 282) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#195bb0"/>
+<path d="M358 282 L358.0 211.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(358 205) rotate(-90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<text x="240" y="255" text-anchor="middle" font-size="21" font-weight="700" fill="#526b80">Parcel</text>
+</g>
+<circle cx="558" cy="146" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="558" y="152" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="587" y="153" text-anchor="start" font-size="24" font-weight="700" fill="#195bb0">Client</text>
+<text x="587" y="185" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">MainActivity nhận IBinder khi bindService</text>
+<text x="587" y="211" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">kết nối thành công.</text>
+<path d="M544 249 L1008 249" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="276" r="16" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="558" y="282" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="587" y="283" text-anchor="start" font-size="24" font-weight="700" fill="#006f68">Server</text>
+<text x="587" y="315" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">ProbeService chạy ở process :probe và</text>
+<text x="587" y="341" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">triển khai IProbe.Stub.</text>
+<path d="M544 379 L1008 379" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="406" r="16" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="558" y="412" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="587" y="413" text-anchor="start" font-size="24" font-weight="700" fill="#6947ad">Kênh truyền</text>
+<text x="587" y="445" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Binder chuyển dữ liệu giữa hai không</text>
+<text x="587" y="471" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">gian địa chỉ tách biệt.</text>
+<rect x="0" y="536" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="574" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="581" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="567.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Trong ví dụ này hai process có thể cùng UID nhưng có PID khác nhau. Parcel chứa dữ liệu</text>
+<text x="81" y="595.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">của lời gọi.</text>
+</svg>

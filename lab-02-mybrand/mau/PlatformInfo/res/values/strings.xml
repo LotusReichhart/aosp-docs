@@ -1,0 +1,8 @@
+<resources>
+    <string name="dashboard_title" translatable="false">Platform Info</string>
+    <overlayable name="Dashboard">
+        <policy type="product">
+            <item type="string" name="dashboard_title"/>
+        </policy>
+    </overlayable>
+</resources>

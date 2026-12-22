@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="643" viewBox="0 0 1040 643" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 11 · Lần từ tên module tới mã VHAL</title>
+<desc id="desc">1. Tìm nơi chọn module. Trong shared/auto/device_vendor.mk, đọc LOCAL_VHAL_PRODUCT_PACKAGE.. 2. Tìm APEX. Tìm tên module kết thúc bằng .cf trong apex/Android.bp.. 3. Tìm binary. Theo mục binaries về Android.bp trong guest/hals/vehicle.. 4. Mở tệp C++. Từ srcs, tìm VehicleService.cpp và lệnh AServiceManager_addService.. 5. Ghi revision. Dùng git -C device/google/cuttlefish rev-parse HEAD để lưu SHA..</desc>
+<rect x="0" y="0" width="1040" height="643" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 11</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#006f68">SƠ ĐỒ LUỒNG</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     2 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Lần từ tên module tới mã VHAL</text>
+<path d="M61 178 L61.0 203.0" fill="none" stroke="#195bb0" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(61 209) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#195bb0"/>
+<circle cx="61" cy="155" r="21" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="61" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="102" y="122" width="904" height="66" rx="10" fill="#e0edff" stroke="none" stroke-width="2"/>
+<text x="123" y="163" text-anchor="start" font-size="22" font-weight="700" fill="#195bb0">Tìm nơi chọn module</text>
+<path d="M458 135 L458 175" fill="none" stroke="#195bb0" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="479" y="149.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Trong shared/auto/device_vendor.mk, đọc</text>
+<text x="479" y="174.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">LOCAL_VHAL_PRODUCT_PACKAGE.</text>
+<path d="M61 260 L61.0 285.0" fill="none" stroke="#195bb0" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(61 291) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#195bb0"/>
+<circle cx="61" cy="237" r="21" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="61" y="243" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<rect x="102" y="204" width="904" height="66" rx="10" fill="#e0edff" stroke="none" stroke-width="2"/>
+<text x="123" y="245" text-anchor="start" font-size="22" font-weight="700" fill="#195bb0">Tìm APEX</text>
+<path d="M458 217 L458 257" fill="none" stroke="#195bb0" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="479" y="231.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Tìm tên module kết thúc bằng .cf trong</text>
+<text x="479" y="256.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">apex/Android.bp.</text>
+<path d="M61 342 L61.0 367.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(61 373) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<circle cx="61" cy="319" r="21" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="61" y="325" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<rect x="102" y="286" width="904" height="66" rx="10" fill="#d9f5ee" stroke="none" stroke-width="2"/>
+<text x="123" y="327" text-anchor="start" font-size="22" font-weight="700" fill="#006f68">Tìm binary</text>
+<path d="M458 299 L458 339" fill="none" stroke="#006f68" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="479" y="313.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Theo mục binaries về Android.bp trong</text>
+<text x="479" y="338.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">guest/hals/vehicle.</text>
+<path d="M61 424 L61.0 449.0" fill="none" stroke="#6947ad" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(61 455) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#6947ad"/>
+<circle cx="61" cy="401" r="21" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="61" y="407" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">4</text>
+<rect x="102" y="368" width="904" height="66" rx="10" fill="#eee8ff" stroke="none" stroke-width="2"/>
+<text x="123" y="409" text-anchor="start" font-size="22" font-weight="700" fill="#6947ad">Mở tệp C++</text>
+<path d="M458 381 L458 421" fill="none" stroke="#6947ad" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="479" y="395.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Từ srcs, tìm VehicleService.cpp và lệnh</text>
+<text x="479" y="420.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">AServiceManager_addService.</text>
+<circle cx="61" cy="483" r="21" fill="#a2480a" stroke="none" stroke-width="2"/>
+<text x="61" y="489" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">5</text>
+<rect x="102" y="450" width="904" height="66" rx="10" fill="#ffeed6" stroke="none" stroke-width="2"/>
+<text x="123" y="491" text-anchor="start" font-size="22" font-weight="700" fill="#a2480a">Ghi revision</text>
+<path d="M458 463 L458 503" fill="none" stroke="#a2480a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="479" y="477.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Dùng git -C device/google/cuttlefish rev-parse</text>
+<text x="479" y="502.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">HEAD để lưu SHA.</text>
+<rect x="0" y="567" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="605" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="612" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="612.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Tên module Soong, tên APEX khi mount và tên instance Binder là ba định danh riêng.</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="710" viewBox="0 0 1040 710" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 10 · Kiểm tra IVehicle/default trên Cuttlefish</title>
+<desc id="desc">Product đã chọn APEX? Nếu không, Xem LOCAL_VHAL_PRODUCT_PACKAGE trong device_vendor.mk.. Có fragment của HAL? Nếu không, Tìm trong APEX và manifest đã hợp nhất của thiết bị.. Version phù hợp matrix? Nếu không, Đọc target-level và dải phiên bản áp dụng cho thiết bị.. Tìm được IVehicle/default? Nếu không, Xem init, kết nối gRPC, log crash và SELinux.. Thử đọc INFO_MAKE</desc>
+<rect x="0" y="0" width="1040" height="710" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 10</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#006f68">SƠ ĐỒ LUỒNG</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     2 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Kiểm tra IVehicle/default trên Cuttlefish</text>
+<rect x="32" y="120" width="446" height="68" rx="14" fill="#e0edff" stroke="#195bb0" stroke-width="2"/>
+<circle cx="63" cy="154" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="63" y="160" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="277" y="161" text-anchor="middle" font-size="22" font-weight="700" fill="#195bb0">Product đã chọn APEX?</text>
+<path d="M479 154 L601.0 154.0" fill="none" stroke="#a2480a" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(607 154) rotate(0.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#a2480a"/>
+<text x="542" y="144" text-anchor="middle" font-size="18" font-weight="700" fill="#a2480a">Không</text>
+<path d="M254 189 L254.0 212.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(254 218) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<text x="270" y="211" text-anchor="start" font-size="17" font-weight="700" fill="#006f68">Có</text>
+<rect x="612" y="120" width="396" height="68" rx="12" fill="#ffeed6" stroke="none" stroke-width="2"/>
+<text x="810" y="148.5" text-anchor="middle" font-size="18" font-weight="700" fill="#a2480a">Xem LOCAL_VHAL_PRODUCT_PACKAGE</text>
+<text x="810" y="173.5" text-anchor="middle" font-size="19" font-weight="700" fill="#a2480a">trong device_vendor.mk.</text>
+<rect x="32" y="220" width="446" height="68" rx="14" fill="#e0edff" stroke="#195bb0" stroke-width="2"/>
+<circle cx="63" cy="254" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="63" y="260" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="277" y="261" text-anchor="middle" font-size="22" font-weight="700" fill="#195bb0">Có fragment của HAL?</text>
+<path d="M479 254 L601.0 254.0" fill="none" stroke="#a2480a" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(607 254) rotate(0.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#a2480a"/>
+<text x="542" y="244" text-anchor="middle" font-size="18" font-weight="700" fill="#a2480a">Không</text>
+<path d="M254 289 L254.0 312.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(254 318) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<text x="270" y="311" text-anchor="start" font-size="17" font-weight="700" fill="#006f68">Có</text>
+<rect x="612" y="220" width="396" height="68" rx="12" fill="#ffeed6" stroke="none" stroke-width="2"/>
+<text x="810" y="248.5" text-anchor="middle" font-size="19" font-weight="700" fill="#a2480a">Tìm trong APEX và manifest đã hợp</text>
+<text x="810" y="273.5" text-anchor="middle" font-size="19" font-weight="700" fill="#a2480a">nhất của thiết bị.</text>
+<rect x="32" y="320" width="446" height="68" rx="14" fill="#e0edff" stroke="#195bb0" stroke-width="2"/>
+<circle cx="63" cy="354" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="63" y="360" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="277" y="361" text-anchor="middle" font-size="22" font-weight="700" fill="#195bb0">Version phù hợp matrix?</text>
+<path d="M479 354 L601.0 354.0" fill="none" stroke="#a2480a" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(607 354) rotate(0.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#a2480a"/>
+<text x="542" y="344" text-anchor="middle" font-size="18" font-weight="700" fill="#a2480a">Không</text>
+<path d="M254 389 L254.0 412.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(254 418) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<text x="270" y="411" text-anchor="start" font-size="17" font-weight="700" fill="#006f68">Có</text>
+<rect x="612" y="320" width="396" height="68" rx="12" fill="#ffeed6" stroke="none" stroke-width="2"/>
+<text x="810" y="348.5" text-anchor="middle" font-size="19" font-weight="700" fill="#a2480a">Đọc target-level và dải phiên bản áp</text>
+<text x="810" y="373.5" text-anchor="middle" font-size="19" font-weight="700" fill="#a2480a">dụng cho thiết bị.</text>
+<rect x="32" y="420" width="446" height="68" rx="14" fill="#e0edff" stroke="#195bb0" stroke-width="2"/>
+<circle cx="63" cy="454" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="63" y="460" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">4</text>
+<text x="277" y="461" text-anchor="middle" font-size="22" font-weight="700" fill="#195bb0">Tìm được IVehicle/default?</text>
+<path d="M479 454 L601.0 454.0" fill="none" stroke="#a2480a" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(607 454) rotate(0.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#a2480a"/>
+<text x="542" y="444" text-anchor="middle" font-size="18" font-weight="700" fill="#a2480a">Không</text>
+<path d="M254 489 L254.0 512.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(254 518) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<text x="270" y="511" text-anchor="start" font-size="17" font-weight="700" fill="#006f68">Có</text>
+<rect x="612" y="420" width="396" height="68" rx="12" fill="#ffeed6" stroke="none" stroke-width="2"/>
+<text x="810" y="448.5" text-anchor="middle" font-size="19" font-weight="700" fill="#a2480a">Xem init, kết nối gRPC, log crash và</text>
+<text x="810" y="473.5" text-anchor="middle" font-size="19" font-weight="700" fill="#a2480a">SELinux.</text>
+<rect x="32" y="520" width="446" height="64" rx="10" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="255.0" y="559.48" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Thử đọc INFO_MAKE</text>
+<text x="809" y="559" text-anchor="middle" font-size="19" font-weight="400" fill="#526b80">Sửa lỗi rồi kiểm tra lại bước đó.</text>
+<rect x="0" y="634" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="672" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="679" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="665.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Trong ví dụ, fragment khai báo V3 và matrix 202504 có dải 1–4. Cần xác định matrix áp dụng</text>
+<text x="81" y="693.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">cho máy đang xét.</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="643" viewBox="0 0 1040 643" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 14 · Từ tên lunch đến thư mục đầu ra</title>
+<desc id="desc">1. Đọc đăng ký. Tìm aosp_cf_x86_64_auto trong AndroidProducts.mk.. 2. Đọc product. Mở vsoc_x86_64_only/auto/aosp_cf.mk và tìm PRODUCT_DEVICE.. 3. Chọn board. vsoc_x86_64_only dẫn tới BoardConfig.mk tương ứng.. 4. Kiểm tra cấu hình. Sau lunch thành công, xem TARGET_DEVICE và TARGET_ARCH bằng get_build_var.. 5. Xác nhận đầu ra. Đọc ANDROID_PRODUCT_OUT và so sánh với product kế thừa MyBrand..</desc>
+<rect x="0" y="0" width="1040" height="643" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 14</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#006f68">SƠ ĐỒ LUỒNG</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     2 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Từ tên lunch đến thư mục đầu ra</text>
+<path d="M61 178 L61.0 203.0" fill="none" stroke="#195bb0" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(61 209) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#195bb0"/>
+<circle cx="61" cy="155" r="21" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="61" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="102" y="122" width="904" height="66" rx="10" fill="#e0edff" stroke="none" stroke-width="2"/>
+<text x="123" y="163" text-anchor="start" font-size="22" font-weight="700" fill="#195bb0">Đọc đăng ký</text>
+<path d="M458 135 L458 175" fill="none" stroke="#195bb0" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="479" y="149.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Tìm aosp_cf_x86_64_auto trong</text>
+<text x="479" y="174.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">AndroidProducts.mk.</text>
+<path d="M61 260 L61.0 285.0" fill="none" stroke="#195bb0" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(61 291) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#195bb0"/>
+<circle cx="61" cy="237" r="21" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="61" y="243" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<rect x="102" y="204" width="904" height="66" rx="10" fill="#e0edff" stroke="none" stroke-width="2"/>
+<text x="123" y="245" text-anchor="start" font-size="22" font-weight="700" fill="#195bb0">Đọc product</text>
+<path d="M458 217 L458 257" fill="none" stroke="#195bb0" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="479" y="231.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Mở vsoc_x86_64_only/auto/aosp_cf.mk và tìm</text>
+<text x="479" y="256.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">PRODUCT_DEVICE.</text>
+<path d="M61 342 L61.0 367.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(61 373) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<circle cx="61" cy="319" r="21" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="61" y="325" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<rect x="102" y="286" width="904" height="66" rx="10" fill="#d9f5ee" stroke="none" stroke-width="2"/>
+<text x="123" y="327" text-anchor="start" font-size="22" font-weight="700" fill="#006f68">Chọn board</text>
+<path d="M458 299 L458 339" fill="none" stroke="#006f68" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="479" y="313.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">vsoc_x86_64_only dẫn tới BoardConfig.mk tương</text>
+<text x="479" y="338.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">ứng.</text>
+<path d="M61 424 L61.0 449.0" fill="none" stroke="#6947ad" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(61 455) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#6947ad"/>
+<circle cx="61" cy="401" r="21" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="61" y="407" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">4</text>
+<rect x="102" y="368" width="904" height="66" rx="10" fill="#eee8ff" stroke="none" stroke-width="2"/>
+<text x="123" y="409" text-anchor="start" font-size="22" font-weight="700" fill="#6947ad">Kiểm tra cấu hình</text>
+<path d="M458 381 L458 421" fill="none" stroke="#6947ad" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="479" y="395.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Sau lunch thành công, xem TARGET_DEVICE và</text>
+<text x="479" y="420.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">TARGET_ARCH bằng get_build_var.</text>
+<circle cx="61" cy="483" r="21" fill="#a2480a" stroke="none" stroke-width="2"/>
+<text x="61" y="489" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">5</text>
+<rect x="102" y="450" width="904" height="66" rx="10" fill="#ffeed6" stroke="none" stroke-width="2"/>
+<text x="123" y="491" text-anchor="start" font-size="22" font-weight="700" fill="#a2480a">Xác nhận đầu ra</text>
+<path d="M458 463 L458 503" fill="none" stroke="#a2480a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="479" y="477.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Đọc ANDROID_PRODUCT_OUT và so sánh với</text>
+<text x="479" y="502.5" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">product kế thừa MyBrand.</text>
+<rect x="0" y="567" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="605" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="612" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="598.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Hai product dùng chung device có thể trùng thư mục image. Chọn OUT_DIR riêng nếu cần giữ</text>
+<text x="81" y="626.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">cả hai bản.</text>
+</svg>

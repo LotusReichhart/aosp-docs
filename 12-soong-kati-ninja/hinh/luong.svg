@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="628" viewBox="0 0 1040 628" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 12 · Điều gì cần để đưa CarSettings vào image?</title>
+<desc id="desc">Định nghĩa module. Android.bp mô tả CarSettings và thư viện. Lựa chọn của product. PRODUCT_PACKAGES yêu cầu CarSettings. Build và cài vào cây đầu ra. Tạo APK, giải quyết phụ thuộc và chọn vị trí cài. Tạo image. Kiểm tra APK trên guest sau khi boot image mới.</desc>
+<rect x="0" y="0" width="1040" height="628" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 12</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#006f68">SƠ ĐỒ LUỒNG</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     2 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Điều gì cần để đưa CarSettings vào image?</text>
+<rect x="33" y="124" width="470" height="97" rx="14" fill="#e0edff" stroke="none" stroke-width="2"/>
+<text x="268.0" y="163" text-anchor="middle" font-size="24" font-weight="700" fill="#195bb0">Định nghĩa module</text>
+<text x="268.0" y="198" text-anchor="middle" font-size="20" font-weight="400" fill="#142f4b">Android.bp mô tả CarSettings và thư viện.</text>
+<rect x="536" y="124" width="470" height="97" rx="14" fill="#d9f5ee" stroke="none" stroke-width="2"/>
+<text x="771.0" y="163" text-anchor="middle" font-size="24" font-weight="700" fill="#006f68">Lựa chọn của product</text>
+<text x="771.0" y="198" text-anchor="middle" font-size="20" font-weight="400" fill="#142f4b">PRODUCT_PACKAGES yêu cầu CarSettings.</text>
+<rect x="228" y="288" width="584" height="97" rx="14" fill="#eee8ff" stroke="none" stroke-width="2"/>
+<text x="520.0" y="327" text-anchor="middle" font-size="24" font-weight="700" fill="#6947ad">Build và cài vào cây đầu ra</text>
+<text x="520.0" y="362" text-anchor="middle" font-size="20" font-weight="400" fill="#142f4b">Tạo APK, giải quyết phụ thuộc và chọn vị trí cài.</text>
+<rect x="228" y="417" width="584" height="97" rx="14" fill="#ffeed6" stroke="none" stroke-width="2"/>
+<text x="520.0" y="456" text-anchor="middle" font-size="24" font-weight="700" fill="#a2480a">Tạo image</text>
+<text x="520.0" y="491" text-anchor="middle" font-size="20" font-weight="400" fill="#142f4b">Kiểm tra APK trên guest sau khi boot image mới.</text>
+<path d="M268 223 V253 H771 V223 M520 253 V276" fill="none" stroke="#526b80" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(520 285) rotate(90)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#526b80"/>
+<path d="M520 388 L520.0 408.0" fill="none" stroke="#526b80" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(520 414) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#526b80"/>
+<rect x="0" y="552" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="590" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="597" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="583.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Lệnh m CarSettings có thể tạo APK riêng. Cần kiểm tra thêm lựa chọn của product và nội</text>
+<text x="81" y="611.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">dung image.</text>
+</svg>

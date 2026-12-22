@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="612" viewBox="0 0 1040 612" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 17 · Nhiều dòng FAILED có thể cùng một nguyên nhân</title>
+<desc id="desc">Tác vụ song song. Ninja có thể chạy nhiều tác vụ Java và C++ cùng lúc. Thời điểm dừng. Khi Ninja thoát, các tác vụ đang chạy có thể báo bị hủy. Phần chưa chạy. Nét đứt minh họa phần việc còn lại. Tìm nguyên nhân khiến build dừng trước.</desc>
+<rect x="0" y="0" width="1040" height="612" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 17</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#195bb0">HÌNH MINH HỌA</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     1 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Nhiều dòng FAILED có thể cùng một nguyên nhân</text>
+<rect x="30" y="120" width="488" height="392" rx="18" fill="#edf3f8" stroke="none" stroke-width="2"/>
+<g transform="translate(34 126) scale(1)">
+<text x="240" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#142f4b">Một lần build bị dừng</text>
+<text x="21" y="99" text-anchor="start" font-size="18" font-weight="700" fill="#334d66">Tác vụ A</text>
+<rect x="130" y="78" width="289" height="27" rx="6" fill="#d1dce6" stroke="none" stroke-width="2"/>
+<rect x="130" y="78" width="210" height="27" rx="6" fill="#195bb0" stroke="none" stroke-width="2"/>
+<path d="M343 91 L420 91" fill="none" stroke="#526b80" stroke-width="3" stroke-dasharray="7 7"/>
+<text x="21" y="174" text-anchor="start" font-size="18" font-weight="700" fill="#334d66">Tác vụ B</text>
+<rect x="130" y="153" width="289" height="27" rx="6" fill="#d1dce6" stroke="none" stroke-width="2"/>
+<rect x="130" y="153" width="210" height="27" rx="6" fill="#006f68" stroke="none" stroke-width="2"/>
+<path d="M343 166 L420 166" fill="none" stroke="#526b80" stroke-width="3" stroke-dasharray="7 7"/>
+<text x="21" y="249" text-anchor="start" font-size="18" font-weight="700" fill="#334d66">Tác vụ C</text>
+<rect x="130" y="228" width="289" height="27" rx="6" fill="#d1dce6" stroke="none" stroke-width="2"/>
+<rect x="130" y="228" width="210" height="27" rx="6" fill="#6947ad" stroke="none" stroke-width="2"/>
+<path d="M343 241 L420 241" fill="none" stroke="#526b80" stroke-width="3" stroke-dasharray="7 7"/>
+<path d="M340 58 L340 268" fill="none" stroke="#b53143" stroke-width="4" stroke-dasharray="none"/>
+<text x="339" y="296" text-anchor="middle" font-size="20" font-weight="700" fill="#b53143">Ninja thoát</text>
+<text x="240" y="348" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">Tìm lỗi xuất hiện trước mốc này</text>
+</g>
+<circle cx="558" cy="146" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="558" y="152" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="587" y="153" text-anchor="start" font-size="24" font-weight="700" fill="#195bb0">Tác vụ song song</text>
+<text x="587" y="185" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Ninja có thể chạy nhiều tác vụ Java và C++</text>
+<text x="587" y="211" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">cùng lúc.</text>
+<path d="M544 249 L1008 249" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="276" r="16" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="558" y="282" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="587" y="283" text-anchor="start" font-size="24" font-weight="700" fill="#006f68">Thời điểm dừng</text>
+<text x="587" y="315" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Khi Ninja thoát, các tác vụ đang chạy có</text>
+<text x="587" y="341" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">thể báo bị hủy.</text>
+<path d="M544 379 L1008 379" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="406" r="16" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="558" y="412" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="587" y="413" text-anchor="start" font-size="24" font-weight="700" fill="#6947ad">Phần chưa chạy</text>
+<text x="587" y="445" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Nét đứt minh họa phần việc còn lại. Tìm</text>
+<text x="587" y="471" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">nguyên nhân khiến build dừng trước.</text>
+<rect x="0" y="536" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="574" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="581" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="567.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Đây là dòng thời gian minh họa. Thông báo action cancelled không đủ để quy lỗi cho một</text>
+<text x="81" y="595.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">module hay cho RAM.</text>
+</svg>

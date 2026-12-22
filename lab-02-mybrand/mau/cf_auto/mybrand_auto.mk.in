@@ -1,0 +1,6 @@
+$(call inherit-product, device/google/cuttlefish/vsoc_x86_64_only/auto/aosp_cf.mk)
+
+PRODUCT_NAME := mybrand_auto
+PRODUCT_BRAND := MyBrand
+PRODUCT_MODEL := MyBrand AAOS Lab
+PRODUCT_PACKAGES += MyBrandPlatformInfo MyBrandThemeOverlay

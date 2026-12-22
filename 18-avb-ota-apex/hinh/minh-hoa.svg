@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="612" viewBox="0 0 1040 612" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 18 · Xác minh các partition thuộc nhóm system</title>
+<desc id="desc">vbmeta. Bootloader dùng gốc tin cậy để kiểm tra metadata AVB. vbmeta_system. Metadata được liên kết với vbmeta để xác minh nhóm partition hệ thống. Các partition. Thay APK trong product có thể làm thay đổi dữ liệu và metadata cần xác minh.</desc>
+<rect x="0" y="0" width="1040" height="612" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 18</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#195bb0">HÌNH MINH HỌA</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     1 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Xác minh các partition thuộc nhóm system</text>
+<rect x="30" y="120" width="488" height="392" rx="18" fill="#edf3f8" stroke="none" stroke-width="2"/>
+<g transform="translate(34 126) scale(1)">
+<rect x="65" y="15" width="350" height="60" rx="10" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="240.0" y="52.82" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">vbmeta</text>
+<path d="M240 80 L240.0 113.0" fill="none" stroke="#195bb0" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(240 119) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#195bb0"/>
+<rect x="65" y="124" width="350" height="63" rx="10" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="240.0" y="162.98" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">vbmeta_system</text>
+<path d="M240 187 V241 H82 V271 M240 241 H398 V271 M240 241 V271" fill="none" stroke="#6947ad" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(82 277) rotate(90)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#6947ad"/>
+<rect x="9" y="281" width="146" height="66" rx="10" fill="#eee8ff" stroke="none" stroke-width="2"/>
+<text x="82.0" y="321.14" text-anchor="middle" font-size="21" font-weight="700" fill="#6947ad">system</text>
+<path transform="translate(240 277) rotate(90)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#6947ad"/>
+<rect x="167" y="281" width="146" height="66" rx="10" fill="#eee8ff" stroke="none" stroke-width="2"/>
+<text x="240.0" y="321.14" text-anchor="middle" font-size="21" font-weight="700" fill="#6947ad">product</text>
+<path transform="translate(398 277) rotate(90)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#6947ad"/>
+<rect x="325" y="281" width="146" height="66" rx="10" fill="#eee8ff" stroke="none" stroke-width="2"/>
+<text x="398.0" y="321.14" text-anchor="middle" font-size="21" font-weight="700" fill="#6947ad">system_ext</text>
+</g>
+<circle cx="558" cy="146" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="558" y="152" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="587" y="153" text-anchor="start" font-size="24" font-weight="700" fill="#195bb0">vbmeta</text>
+<text x="587" y="185" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Bootloader dùng gốc tin cậy để kiểm tra</text>
+<text x="587" y="211" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">metadata AVB.</text>
+<path d="M544 249 L1008 249" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="276" r="16" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="558" y="282" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="587" y="283" text-anchor="start" font-size="24" font-weight="700" fill="#006f68">vbmeta_system</text>
+<text x="587" y="315" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Metadata được liên kết với vbmeta để xác</text>
+<text x="587" y="341" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">minh nhóm partition hệ thống.</text>
+<path d="M544 379 L1008 379" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="406" r="16" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="558" y="412" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="587" y="413" text-anchor="start" font-size="24" font-weight="700" fill="#6947ad">Các partition</text>
+<text x="587" y="445" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Thay APK trong product có thể làm thay</text>
+<text x="587" y="471" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">đổi dữ liệu và metadata cần xác minh.</text>
+<rect x="0" y="536" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="574" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="581" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="567.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Chỉ minh họa một nhánh AVB của Cuttlefish. Không dùng khóa test của bản lab cho sản</text>
+<text x="81" y="595.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">phẩm phát hành.</text>
+</svg>

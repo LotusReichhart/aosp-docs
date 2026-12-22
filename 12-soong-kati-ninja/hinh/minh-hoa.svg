@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="612" viewBox="0 0 1040 612" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 12 · Hai nguồn quy tắc cùng tạo đồ thị build</title>
+<desc id="desc">Soong. Đọc module Blueprint, tính biến thể và quan hệ phụ thuộc. Kati. Xử lý phần logic Make và sinh quy tắc cho Ninja. Ninja. Chạy các tác vụ cần thiết dựa trên đầu vào, đầu ra và trạng thái đã có.</desc>
+<rect x="0" y="0" width="1040" height="612" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 12</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#195bb0">HÌNH MINH HỌA</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     1 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Hai nguồn quy tắc cùng tạo đồ thị build</text>
+<rect x="30" y="120" width="488" height="392" rx="18" fill="#edf3f8" stroke="none" stroke-width="2"/>
+<g transform="translate(34 126) scale(1)">
+<rect x="20" y="24" width="205" height="52" rx="10" fill="#e0edff" stroke="none" stroke-width="2"/>
+<text x="122.5" y="57.14" text-anchor="middle" font-size="21" font-weight="700" fill="#195bb0">Android.bp</text>
+<path d="M122 79 L122.0 111.0" fill="none" stroke="#195bb0" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(122 117) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#195bb0"/>
+<rect x="20" y="123" width="205" height="58" rx="10" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="122.5" y="159.82" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">Soong</text>
+<rect x="255" y="24" width="205" height="52" rx="10" fill="#d9f5ee" stroke="none" stroke-width="2"/>
+<text x="357.5" y="57.14" text-anchor="middle" font-size="21" font-weight="700" fill="#006f68">Makefile</text>
+<path d="M357 79 L357.0 111.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(357 117) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<rect x="255" y="123" width="205" height="58" rx="10" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="357.5" y="159.82" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">Kati</text>
+<path d="M122 181 V219 H357 V181 M240 219 V252" fill="none" stroke="#526b80" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(240 257) rotate(90)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#526b80"/>
+<rect x="54" y="262" width="372" height="75" rx="10" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="240.0" y="306.98" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Ninja  ·  đồ thị tác vụ</text>
+</g>
+<circle cx="558" cy="146" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="558" y="152" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="587" y="153" text-anchor="start" font-size="24" font-weight="700" fill="#195bb0">Soong</text>
+<text x="587" y="185" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Đọc module Blueprint, tính biến thể và</text>
+<text x="587" y="211" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">quan hệ phụ thuộc.</text>
+<path d="M544 249 L1008 249" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="276" r="16" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="558" y="282" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="587" y="283" text-anchor="start" font-size="24" font-weight="700" fill="#006f68">Kati</text>
+<text x="587" y="315" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Xử lý phần logic Make và sinh quy tắc cho</text>
+<text x="587" y="341" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Ninja.</text>
+<path d="M544 379 L1008 379" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="406" r="16" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="558" y="412" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="587" y="413" text-anchor="start" font-size="24" font-weight="700" fill="#6947ad">Ninja</text>
+<text x="587" y="445" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Chạy các tác vụ cần thiết dựa trên đầu</text>
+<text x="587" y="471" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">vào, đầu ra và trạng thái đã có.</text>
+<rect x="0" y="536" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="574" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="581" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="567.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Hai nhánh biểu diễn nguồn quy tắc. Thứ tự điều phối thực tế nằm trong</text>
+<text x="81" y="595.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">build/soong/ui/build/build.go.</text>
+</svg>

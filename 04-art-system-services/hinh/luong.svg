@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 04 · getPackageInfo khi cache không có dữ liệu</title>
+<desc id="desc">Activity → Manager phía app (getPackageInfo). Manager phía app → Package Manager (IPackageManager). Package Manager → Manager phía app (PackageInfo / null). Manager phía app → Activity (Kết quả hoặc lỗi).</desc>
+<rect x="0" y="0" width="1040" height="560" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 04</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#006f68">SƠ ĐỒ LUỒNG</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     2 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">getPackageInfo khi cache không có dữ liệu</text>
+<rect x="38.0" y="125" width="317.3333333333333" height="54" rx="10" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="196.66666666666666" y="159.48" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Activity</text>
+<path d="M196.66666666666666 183 L196.66666666666666 453" fill="none" stroke="#c4d4e0" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="361.3333333333333" y="125" width="317.3333333333333" height="54" rx="10" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="520.0" y="159.48" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Manager phía app</text>
+<path d="M520.0 183 L520.0 453" fill="none" stroke="#c4d4e0" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="684.6666666666666" y="125" width="317.3333333333333" height="54" rx="10" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="843.3333333333333" y="159.48" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Package Manager</text>
+<path d="M843.3333333333333 183 L843.3333333333333 453" fill="none" stroke="#c4d4e0" stroke-width="3" stroke-dasharray="7 7"/>
+<path d="M196.66666666666666 236 L514.0 236.0" fill="none" stroke="#195bb0" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(520.0 236) rotate(0.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#195bb0"/>
+<circle cx="212.66666666666666" cy="211" r="14" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="212.66666666666666" y="217" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="373.3333333333333" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#195bb0">getPackageInfo</text>
+<path d="M520.0 303 L837.3333333333333 303.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(843.3333333333333 303) rotate(0.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<circle cx="536.0" cy="278" r="14" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="536.0" y="284" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="696.6666666666666" y="285" text-anchor="middle" font-size="20" font-weight="700" fill="#006f68">IPackageManager</text>
+<path d="M843.3333333333333 370 L526.0 370.0" fill="none" stroke="#6947ad" stroke-width="3" stroke-dasharray="7 7"/>
+<path transform="translate(520.0 370) rotate(180.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#6947ad"/>
+<circle cx="536.0" cy="345" r="14" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="536.0" y="351" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="696.6666666666666" y="352" text-anchor="middle" font-size="20" font-weight="700" fill="#6947ad">PackageInfo / null</text>
+<path d="M520.0 437 L202.66666666666666 437.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="7 7"/>
+<path transform="translate(196.66666666666666 437) rotate(180.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<circle cx="212.66666666666666" cy="412" r="14" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="212.66666666666666" y="418" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">4</text>
+<text x="373.3333333333333" y="419" text-anchor="middle" font-size="20" font-weight="700" fill="#006f68">Kết quả hoặc lỗi</text>
+<rect x="0" y="484" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="522" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="529" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="515.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Nếu cache còn hiệu lực, có thể bỏ qua bước 2 và 3. Dịch vụ còn xét user và quyền nhìn thấy</text>
+<text x="81" y="543.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">package.</text>
+</svg>

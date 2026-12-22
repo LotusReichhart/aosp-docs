@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.mybrand.platforminfo">
+    <uses-feature android:name="android.hardware.type.automotive" android:required="true"/>
+    <uses-permission android:name="android.car.permission.CAR_INFO"/>
+    <application android:label="MyBrand Platform Info">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <service android:name=".ProbeService" android:process=":probe" android:exported="false"/>
+    </application>
+</manifest>

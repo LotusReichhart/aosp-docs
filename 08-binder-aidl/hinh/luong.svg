@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="694" viewBox="0 0 1040 694" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 08 · Theo dấu giá trị trả về của serverPid()</title>
+<desc id="desc">MainActivity → Stub.Proxy (serverPid()). Stub.Proxy → IProbe.Stub (Binder transact). IProbe.Stub → Hàm serverPid (Gọi hàm đích). Hàm serverPid → IProbe.Stub (PID server). IProbe.Stub → Stub.Proxy (Parcel chứa int). Stub.Proxy → MainActivity (Trả PID đã đọc).</desc>
+<rect x="0" y="0" width="1040" height="694" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 08</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#006f68">SƠ ĐỒ LUỒNG</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     2 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Theo dấu giá trị trả về của serverPid()</text>
+<rect x="38.0" y="125" width="236.5" height="54" rx="10" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="156.25" y="159.48" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">MainActivity</text>
+<path d="M156.25 183 L156.25 587" fill="none" stroke="#c4d4e0" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="280.5" y="125" width="236.5" height="54" rx="10" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="398.75" y="159.48" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Stub.Proxy</text>
+<path d="M398.75 183 L398.75 587" fill="none" stroke="#c4d4e0" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="523.0" y="125" width="236.5" height="54" rx="10" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="641.25" y="159.48" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">IProbe.Stub</text>
+<path d="M641.25 183 L641.25 587" fill="none" stroke="#c4d4e0" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="765.5" y="125" width="236.5" height="54" rx="10" fill="#a2480a" stroke="none" stroke-width="2"/>
+<text x="883.75" y="159.48" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Hàm serverPid</text>
+<path d="M883.75 183 L883.75 587" fill="none" stroke="#c4d4e0" stroke-width="3" stroke-dasharray="7 7"/>
+<path d="M156.25 236 L392.75 236.0" fill="none" stroke="#195bb0" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(398.75 236) rotate(0.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#195bb0"/>
+<circle cx="172.25" cy="211" r="14" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="172.25" y="217" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="292.5" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#195bb0">serverPid()</text>
+<path d="M398.75 303 L635.25 303.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(641.25 303) rotate(0.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<circle cx="414.75" cy="278" r="14" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="414.75" y="284" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="535.0" y="285" text-anchor="middle" font-size="20" font-weight="700" fill="#006f68">Binder transact</text>
+<path d="M641.25 370 L877.75 370.0" fill="none" stroke="#6947ad" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(883.75 370) rotate(0.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#6947ad"/>
+<circle cx="657.25" cy="345" r="14" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="657.25" y="351" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="777.5" y="352" text-anchor="middle" font-size="20" font-weight="700" fill="#6947ad">Gọi hàm đích</text>
+<path d="M883.75 437 L647.25 437.0" fill="none" stroke="#a2480a" stroke-width="3" stroke-dasharray="7 7"/>
+<path transform="translate(641.25 437) rotate(180.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#a2480a"/>
+<circle cx="657.25" cy="412" r="14" fill="#a2480a" stroke="none" stroke-width="2"/>
+<text x="657.25" y="418" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">4</text>
+<text x="777.5" y="419" text-anchor="middle" font-size="20" font-weight="700" fill="#a2480a">PID server</text>
+<path d="M641.25 504 L404.75 504.0" fill="none" stroke="#6947ad" stroke-width="3" stroke-dasharray="7 7"/>
+<path transform="translate(398.75 504) rotate(180.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#6947ad"/>
+<circle cx="414.75" cy="479" r="14" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="414.75" y="485" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">5</text>
+<text x="535.0" y="486" text-anchor="middle" font-size="20" font-weight="700" fill="#6947ad">Parcel chứa int</text>
+<path d="M398.75 571 L162.25 571.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="7 7"/>
+<path transform="translate(156.25 571) rotate(180.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<circle cx="172.25" cy="546" r="14" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="172.25" y="552" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">6</text>
+<text x="292.5" y="553" text-anchor="middle" font-size="20" font-weight="700" fill="#006f68">Trả PID đã đọc</text>
+<rect x="0" y="618" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="656" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="663" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="649.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Stub và phần triển khai cùng ở process :probe. Kiểm tra log MyBrandProbe để so sánh PID</text>
+<text x="81" y="677.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">client và server.</text>
+</svg>

@@ -1,0 +1,13 @@
+android_app {
+    name: "MyBrandPlatformInfo",
+    srcs: [
+        "src/**/*.java",
+        "src/**/*.aidl",
+    ],
+    aidl: {
+        local_include_dirs: ["src"],
+    },
+    sdk_version: "current",
+    libs: ["android.car-stubs"],
+    product_specific: true,
+}

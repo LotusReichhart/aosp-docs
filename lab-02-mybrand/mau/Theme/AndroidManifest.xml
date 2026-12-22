@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.mybrand.platforminfo.theme">
+    <application android:hasCode="false"/>
+    <overlay android:targetPackage="com.mybrand.platforminfo"
+        android:targetName="Dashboard" android:resourcesMap="@xml/overlays"/>
+</manifest>

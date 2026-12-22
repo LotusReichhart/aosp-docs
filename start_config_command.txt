@@ -1,0 +1,8 @@
+cd aosp-build/
+cd android-16.0.0_r2/
+sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+source build/envsetup.sh
+newgrp cvdnetwork
+lunch aosp_cf_x86_64_auto-bp2a-eng
+m -j8
+launch_cvd

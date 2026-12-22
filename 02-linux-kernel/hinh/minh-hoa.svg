@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="612" viewBox="0 0 1040 612" role="img" aria-labelledby="title desc" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">BÀI 02 · Biên giữa chương trình và kernel</title>
+<desc id="desc">Userspace. Thread của ứng dụng thực thi mã thư viện libbinder. System call. ioctl dùng file descriptor của Binder để chuyển yêu cầu tới driver. Kernel. Driver gửi transaction tới server và có thể đánh thức thread đang chờ.</desc>
+<rect x="0" y="0" width="1040" height="612" rx="0" fill="#fbfdff" stroke="none" stroke-width="2"/>
+<rect x="32" y="20" width="95" height="32" rx="7" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="79" y="43" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BÀI 02</text>
+<text x="142" y="43" text-anchor="start" font-size="17" font-weight="700" fill="#195bb0">HÌNH MINH HỌA</text>
+<text x="1007" y="43" text-anchor="end" font-size="17" font-weight="700" fill="#526b80">AOSP 16   /   AAOS     •     1 / 2</text>
+<text x="31" y="96" text-anchor="start" font-size="35" font-weight="700" fill="#102b46">Biên giữa chương trình và kernel</text>
+<rect x="30" y="120" width="488" height="392" rx="18" fill="#edf3f8" stroke="none" stroke-width="2"/>
+<g transform="translate(34 126) scale(1)">
+<rect x="22" y="17" width="436" height="55" rx="10" fill="#e0edff" stroke="none" stroke-width="2"/>
+<text x="240.0" y="51.64" text-anchor="middle" font-size="21" font-weight="700" fill="#195bb0">Userspace   ·   libbinder</text>
+<rect x="22" y="269" width="436" height="82" rx="10" fill="#eee8ff" stroke="none" stroke-width="2"/>
+<text x="240.0" y="317.14" text-anchor="middle" font-size="21" font-weight="700" fill="#6947ad">Kernel   ·   Binder driver</text>
+<path d="M19 194 L461 194" fill="none" stroke="#526b80" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M100 83 L100.0 251.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(100 257) rotate(90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<path d="M380 257 L380.0 89.0" fill="none" stroke="#006f68" stroke-width="3" stroke-dasharray="none"/>
+<path transform="translate(380 83) rotate(-90.0)" d="M0 0 L-11 -6.38 L-11 6.38 Z" fill="#006f68"/>
+<rect x="128" y="165" width="224" height="58" rx="10" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="240.0" y="202.16" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">ioctl()</text>
+<text x="124" y="132" text-anchor="start" font-size="19" font-weight="700" fill="#195bb0">Gửi yêu cầu</text>
+<text x="358" y="248" text-anchor="end" font-size="19" font-weight="700" fill="#6947ad">Nhận kết quả</text>
+</g>
+<circle cx="558" cy="146" r="16" fill="#195bb0" stroke="none" stroke-width="2"/>
+<text x="558" y="152" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="587" y="153" text-anchor="start" font-size="24" font-weight="700" fill="#195bb0">Userspace</text>
+<text x="587" y="185" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Thread của ứng dụng thực thi mã thư</text>
+<text x="587" y="211" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">viện libbinder.</text>
+<path d="M544 249 L1008 249" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="276" r="16" fill="#006f68" stroke="none" stroke-width="2"/>
+<text x="558" y="282" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="587" y="283" text-anchor="start" font-size="24" font-weight="700" fill="#006f68">System call</text>
+<text x="587" y="315" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">ioctl dùng file descriptor của Binder để</text>
+<text x="587" y="341" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">chuyển yêu cầu tới driver.</text>
+<path d="M544 379 L1008 379" fill="none" stroke="#c4d4e0" stroke-width="1.5" stroke-dasharray="none"/>
+<circle cx="558" cy="406" r="16" fill="#6947ad" stroke="none" stroke-width="2"/>
+<text x="558" y="412" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="587" y="413" text-anchor="start" font-size="24" font-weight="700" fill="#6947ad">Kernel</text>
+<text x="587" y="445" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">Driver gửi transaction tới server và</text>
+<text x="587" y="471" text-anchor="start" font-size="20" font-weight="400" fill="#334d66">có thể đánh thức thread đang chờ.</text>
+<rect x="0" y="536" width="1040" height="76" rx="0" fill="#102b46" stroke="none" stroke-width="2"/>
+<circle cx="48" cy="574" r="16" fill="#a3efe3" stroke="none" stroke-width="2"/>
+<text x="48" y="581" text-anchor="middle" font-size="20" font-weight="700" fill="#102b46">i</text>
+<text x="81" y="581.0" text-anchor="start" font-size="20" font-weight="400" fill="#ffffff">Đường về minh họa một lời gọi đồng bộ. Một transaction có thể liên quan nhiều lần ioctl.</text>
+</svg>
